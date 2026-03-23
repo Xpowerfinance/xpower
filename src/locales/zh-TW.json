@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "首頁",
+    "protocol": "XPower協議",
+    "trust": "XPower Trust",
+    "docs": "Docs",
+    "launchDapp": "Launch DApp"
+  },
+  "hero": {
+    "title": "XPower Finance",
+    "subtitle1": "AI 驅動的互助金融標準",
+    "subtitle2": "讓信任與透明成為收益的基礎"
+  },
+  "features": {
+    "title": "Why XPower",
+    "liquidityFreedom": "流動性自由",
+    "liquidityDesc": "用戶可根據協定規則隨時進入或退出，不依賴人工審批或中心化管理。",
+    "fastEfficient": "收益可預測",
+    "fastEfficientDesc": "收益模型基於可驗證的鏈上策略，而非不透明的承諾或人為操作。",
+    "secure": "風險可分散",
+    "secureDesc": "互助池結構避免單一帳戶承擔集中風險，系統整體吸收波動。",
+    "flexible": "機制可驗證",
+    "flexibleDesc": "所有規則通過智慧合約執行，减少人為干預與信任成本。"
+  },
+  "about": {
+    "title": "XPower重構行業遊戲規則",
+    "steps": {
+      "step1": "用戶通過購買參與門票，將資產注入協議資金池",
+      "step2": "協議為用戶生成份額化權益憑證",
+      "step3": "資金池通過鏈上策略參與收益生成",
+      "step4": "收益按份額自動結算並分配",
+      "step5": "風險通過互助機制在系統內部分散承擔"
+    }
+  },
+  "contact": {
+    "title": "聯繫我們",
+    "subtitle": "有任何問題？我們隨時為你提供幫助",
+    "form": {
+      "name": "姓名",
+      "email": "郵箱",
+      "message": "留言",
+      "namePlaceholder": "請輸入你的姓名",
+      "emailPlaceholder": "your@email.com",
+      "messagePlaceholder": "請描述你的需求或問題...",
+      "submit": "發送消息",
+      "submitting": "發送中...",
+      "required": "*",
+      "fillAllFields": "請填寫所有必填欄位"
+    },
+    "success": "感謝你的留言！我們會盡快回復你。",
+    "info": {
+      "email": "郵箱",
+      "emailValue": "hello@xpower.com",
+      "phone": "電話",
+      "phoneValue": "+86 400-888-8888",
+      "address": "地址",
+      "addressValue": "北京市朝陽區"
+    }
+  },
+  "footer": {
+    "aboutTitle": "About XPower Finance",
+    "quickLinks": {
+      "developerHub": "Developer Hub",
+      "roadmap": "Roadmap",
+      "blog": "Blog"
+    },
+    "blogTitle": "Ecosystem",
+    "blog": {
+      "node": "Node",
+      "community": "Community",
+      "governance": "Governance",
+      "collab": "Collab"
+    },
+    "docsTitle": "Docs",
+    "docs": {
+      "whitepaper": "Whitepaper",
+      "developerDocs": "Developer Docs",
+      "tokenomics": "Tokenomics"
+    }
+  },
+  "partners": {
+    "title": "Partners"
+  },
+ "trust": {
+    "title": "XPower Trust",
+    "liquidityFreedom": "30%",
+    "liquidityDesc": "本金秒速返還",
+    "fastEfficient": "70%",
+    "fastEfficientDesc": "自動改為轉換為算力",
+    "secure": "XPower協定",
+    "secureDesc": "每增加一個使用者參與，都在加強財富護城河",
+    "flexible": "守護您的資金安全"
+  }
+}

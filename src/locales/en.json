@@ -1,0 +1,94 @@
+{
+  "nav": {
+    "home": "Home",
+    "protocol": "XPower Protocol",
+    "trust": "XPower Trust",
+    "docs": "Docs",
+    "launchDapp": "Launch DApp"
+  },
+  "hero": {
+    "title": "XPower Finance",
+    "subtitle1": "An AI-powered cooperative finance standard",
+    "subtitle2": "Where trust and transparency form the foundation of yield"
+  },
+  "features": {
+    "title": "Why XPower",
+    "liquidityFreedom": "Liquidity Freedom",
+    "liquidityDesc": "Users can enter or exit at any time according to protocol rules, without relying on manual approval or centralized management.",
+    "fastEfficient": "Predictable Yield",
+    "fastEfficientDesc": "Returns are generated through verifiable on-chain strategies, not opaque promises or discretionary management.",
+    "secure": "Distributed Risk",
+    "secureDesc": "The mutual pool structure prevents risk concentration in a single account, allowing the system to absorb volatility collectively.",
+    "flexible": "Verifiable Mechanism",
+    "flexibleDesc": "All rules are enforced by smart contracts, reducing human intervention and minimizing trust costs."
+  },
+  "about": {
+    "title": "XPower is redefining the rules of the industry",
+    "steps": {
+      "step1": "Users purchase participation tickets to deposit assets into the protocol pool.",
+      "step2": "The protocol issues fractional ownership certificates to represent user shares.",
+      "step3": "The pooled capital is deployed through on-chain strategies to generate yield.",
+      "step4": "Returns are automatically settled and distributed proportionally.",
+      "step5": "Risk is collectively shared and absorbed through the mutual mechanism."
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "Have any questions? We are here to help",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "namePlaceholder": "Enter your name",
+      "emailPlaceholder": "your@email.com",
+      "messagePlaceholder": "Describe your needs or questions...",
+      "submit": "Send Message",
+      "submitting": "Sending...",
+      "required": "*",
+      "fillAllFields": "Please fill in all required fields"
+    },
+    "success": "Thank you for your message! We will reply as soon as possible.",
+    "info": {
+      "email": "Email",
+      "emailValue": "hello@xpower.com",
+      "phone": "Phone",
+      "phoneValue": "+86 400-888-8888",
+      "address": "Address",
+      "addressValue": "Chaoyang District, Beijing"
+    }
+  },
+  "footer": {
+    "aboutTitle": "About XPower Finance",
+    "quickLinks": {
+      "developerHub": "Developer Hub",
+      "roadmap": "Roadmap",
+      "blog": "Blog"
+    },
+    "blogTitle": "Ecosystem",
+    "blog": {
+      "node": "Node",
+      "community": "Community",
+      "governance": "Governance",
+      "collab": "Collab"
+    },
+    "docsTitle": "Docs",
+    "docs": {
+      "whitepaper": "Whitepaper",
+      "developerDocs": "Developer Docs",
+      "tokenomics": "Tokenomics"
+    }
+  },
+  "partners": {
+    "title": "Partners"
+  },
+  "trust": {
+    "title": "XPower Trust",
+    "liquidityFreedom": "30%",
+    "liquidityDesc": "of principal is instantly reimbursed",
+    "fastEfficient": "70%",
+    "fastEfficientDesc": "is automatically converted into computing power",
+    "secure": "XPower ecosystem",
+    "secureDesc": "Every new participant strengthens the XPower ecosystem, reinforcing a collective wealth moat built on mutual protection",
+    "flexible": "Protects your capital"
+  }
+}
